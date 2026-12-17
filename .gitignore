@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime data (generated locally; do not commit personal/DB files)
+data/app.db
+data/app.db-*
+data/qrcodes/*.png
+data/exports/*
+data/models/*.onnx
+data/models/*.task
+data/models/*.part
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

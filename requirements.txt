@@ -1,0 +1,16 @@
+# Face + QR Attendance System
+# All packages ship pre-built wheels for Windows 10/11 and macOS (Intel + Apple Silicon).
+# No dlib / CMake / C++ build tools are required.
+customtkinter>=5.2.0
+# opencv-contrib-python is a superset of opencv-python (same `cv2` module) and is what
+# mediapipe depends on; installing both side by side breaks `import cv2`.
+opencv-contrib-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24
+qrcode[pil]>=7.4
+mediapipe>=0.10.14
+pandas>=2.0
+openpyxl>=3.1
+fpdf2>=2.7.8
+matplotlib>=3.7
+bcrypt>=4.0
